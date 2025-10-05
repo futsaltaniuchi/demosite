@@ -1,0 +1,334 @@
+@charset "UTF-8";
+
+img{
+    max-width: 100%;
+}
+
+
+.header{
+    width: 100%;
+    height:60px;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+}
+.header__logo{
+    width: 120px;
+    margin-left:210px;
+}
+
+.header__nav{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    
+}
+.header__nav ul{
+    display: flex;
+    list-style: none;
+    margin-right: 210px;
+}
+.header__nav ul li{
+    margin-left: 40px;
+}
+
+.swiper{
+    margin: 0;
+    padding:0;
+    height:720px;
+}
+.swiper-wrapper{
+    width:100%;
+    height:100%;
+    transition-timing-function: linear;
+    
+}
+.swiper-slide{
+    width:100%;
+    margin: 0;
+    text-align: center;
+}
+.swiper-slide img{
+    width:100%;
+    height:100%;
+    display:block;
+    object-fit: cover;
+    object-position: bottom center;
+}
+
+
+
+.mainvisual{
+    width:100%;
+    height: 100vh;
+}
+.mainvisual {
+    position: relative;
+    left: -100%;                 /* 左に画面外までずらす */
+    opacity: 0;                   /* 透明 */
+    transition: all 0.8s ease-in-out;
+    overflow: hidden;
+  }
+
+.mainvisual.show {
+    left: 0;                      /* 元の位置に戻す */
+    opacity: 1;                   /* 表示 */
+  }
+
+.mainvisual img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: bottom center; /* 下側を優先的に表示 */
+    
+}
+
+.about{
+    width: 100%;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 1.5s ease;
+}
+
+.about.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.section-title{
+    font-size:32px;
+    margin-top:80px;
+    font-weight: 600;
+    padding-top:20px;
+}
+.about{
+    padding:0 20px;
+}
+
+.about__content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding:70px ;
+    margin:0 auto;
+}
+.about__content img{
+    width: 120px ; 
+    height: 120px;
+    border-radius: 50%; 
+
+}
+.about__text{
+    text-align: left;
+    margin: 0 30px;
+    
+}
+.about__text .about__name{
+    font-size: 16px;
+    font-weight: 900;
+    margin:  0;
+}
+.about__text p{
+    font-size:14px;
+    margin:10px 0;
+    line-height: 1.75;
+}
+.bicycle{
+    width:100%;
+    text-align: center;
+    padding-bottom:100px;
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 1.5s ease;
+}
+
+.bicycle.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+.bicycle .section-title{
+    font-size: 32px;
+    margin-bottom:50px;
+    padding-top:50px;
+}
+
+
+.bicycle__content{
+    display:flex;
+    padding:0 210px;
+    gap:20px;
+    
+}
+
+.bicycle__item .bicycle__item-title{
+    margin:10px;
+    font-size:16px;
+    font-weight: 700;
+}
+.bicycle__item .bicycle__item-text{
+    font-size:14px;
+    margin:10px;
+}
+.go-top{
+    position:fixed;
+    bottom:10px;
+    right:20px;
+    z-index: 100;
+    display: none;
+}
+.go-top a{
+    display: inline-block;
+    background-color:#333;
+    background-color: rgba(0,0,0,0.3);
+    border-radius: 50%;
+    width:100px;
+    height:100px;
+    text-align: center;
+    line-height: 100px;
+}
+.footer p{
+    text-align: center;
+    margin:10px;
+}
+
+/*レスポンシブ*/
+
+@media screen and (max-width:1024px){
+    /*ヘッダーの両サイドの余白を設定*/
+    .header__logo{
+        margin-left:24px ;
+    }
+    .header__nav ul{
+        margin-right:24px;
+    }
+    /*aboutの両サイドの余白を設定*/
+    .about__content{
+        margin:0 auto;
+        padding:40px;
+
+    }
+    /*bicycleの両サイドの余白を設定*/
+    .bicycle__content{
+        padding:0 40px;
+        gap:16px;
+    }
+}
+
+
+@media screen and(max-width:768px) {
+    .section-title{
+        font-size: 28px;
+        margin-top: 40px;
+    }
+    .header{
+        height:60px;
+    }
+    .header__logo{
+        margin-left: 16px;
+    }
+    .header__nav{
+        justify-content: flex-end;
+    }
+    .header__nav ul{
+        margin-right:16px;
+    }
+    .header__nav ul li{
+        margin-left:24px;
+    }
+    .about__content{
+        align-items: center;
+        padding:16px 16px;
+        margin:12px;
+        display:block;
+    }
+    .about__content img{
+        width:120px;
+        margin-bottom: 16px;
+    }
+    .about__text{
+        width:100%;
+        height:auto;
+        margin:0;
+        text-align: left;
+    }
+    .bicycle__content{
+        display:grid;
+        grid-template-columns: 1fr 1fr;
+        padding:0 16px;
+        gap:16px;
+    }
+}
+
+@media screen and (max-width: 600px){
+.header{
+    height:56px;
+}
+
+.header__logo{
+    width:96px;
+    margin-left:12px;
+}
+.header___nav ul{
+    margin-right:12px;
+}
+
+.header__nav ul li{
+    margin-left:16px;
+}
+.mainvisual{
+    height:calc(100vh -56px);
+}
+
+.about .section-title{
+    font-size:24px;
+    margin-top:32px;
+}
+
+.about__content{
+    margin:0 12px;
+    padding:12px 12px;
+    display:block;
+}
+.about__text{
+    margin:12px;
+
+}
+.about__text p{
+    margin:0 px;
+    text-align: left;
+
+}
+.bicycle .section-title{
+    font-size:24px;
+    margin-top:32px;
+}
+.bicycle{
+    padding-bottom:60px;
+}
+.bicycle__content{
+    grid-template-columns: 1fr;
+    padding:0 12px;
+    gap:12px;
+    display:block;
+}
+.bicycle__item .bicycle__item-text{
+    margin-bottom:30px;
+}
+
+}
+
+/* =========================
+   Responsive
+   ========================= */
+/*
+
+
+@media screen and (max-width: 600px) {
+    
+
+}*/

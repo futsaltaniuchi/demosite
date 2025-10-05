@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/destyle.css@3.0.2/destyle.css">
+    <link rel="stylesheet" href="swiper-bundle.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <h1 class="header__logo">
+            <img src="logo.svg" alt="ロゴ">
+        </h1>
+        <nav class="header__nav">
+            <ul>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Bicycle</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="swiper">
+            <div class="swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <img src="mainvisual.jpg" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="bicycle4.jpg" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="bicycle5.jpg" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="bicycle6.jpg" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="bicycle7.jpg" alt="">
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+            </div>
+
+        </section>
+        <!--<section id="mainvisual" class="mainvisual">
+            <img src="mainvisual.jpg" alt="メインビジュアル">
+        </section>-->
+        <section id="about" class="about">
+            <h2 class="section-title">About</h2>
+            <div class="about__content">
+                <img src="about.jpg" alt="About">
+                <div class="about__text">
+                    <div class="about__name">KAKERU MIYAICHI</div>
+                    <p>テキストテキストテキストテキストテキストテキストテキスト<br>
+                        テキストテキストテキストテキストテキストテキストテキスト<br>
+                        テキストテキストテキストテキストテキストテキストテキスト</p>
+                </div>
+            </div>
+        </section>
+        <section id="bicycle" class="bicycle">
+            <h2 class="section-title">Bicycle</h2>
+            <div class="bicycle__content">
+                <div class="bicycle__item">
+                    <img src="bicycle1.jpg" alt="Bicycle">
+                    <div class="bicycle__item-title">タイトルタイトル</div>
+                    <div class="bicycle__item-text">テキストテキストテキスト</div>
+                </div>
+                <div class="bicycle__item">
+                    <img src="bicycle2.jpg" alt="Bicycle">
+                    <div class="bicycle__item-title">タイトルタイトル</div>
+                    <div class="bicycle__item-text">テキストテキストテキスト</div>
+                </div>
+                <div class="bicycle__item">
+                    <img src="bicycle3.jpg" alt="Bicycle">
+                    <div class="bicycle__item-title">タイトルタイトル</div>
+                    <div class="bicycle__item-text">テキストテキストテキスト</div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+        <div class="go-top"><a href="#">TOPへ</a></div>
+    <footer class="footer">
+        <p>© 2020 Profile</p>
+    </footer>
+    <script src="swiper-bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
